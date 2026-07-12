@@ -6,4 +6,4 @@ The **IT & Data Science (ITDS) Committee** drives CABS's digital transformation 
 
 🌐 **https://www.cabsweb.org**
 
-👯**https://ds4cabs.github.io/**
+🔭 **https://ds4cabs.github.io/**
