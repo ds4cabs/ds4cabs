@@ -5,4 +5,5 @@ The **Chinese American Biopharmaceutical Society (CABS)** is the largest Chinese
 The **IT & Data Science (ITDS) Committee** drives CABS's digital transformation by promoting artificial intelligence, bioinformatics, data science, software development, and computational biology across the life sciences community. Through open-source projects, technical workshops, hackathons, and collaborative initiatives, the committee empowers members to develop practical skills and build innovative solutions that accelerate biomedical research and drug discovery. A flagship initiative is the **CABS Data Science Summer Internship Program**, which provides students with hands-on, mentor-guided experience in AI, machine learning, bioinformatics, software engineering, and data analytics through real-world projects sponsored by industry and academic leaders. Our mission is to cultivate the next generation of computational scientists while fostering a collaborative open-source ecosystem for innovation in biopharma.
 
 🌐 **https://www.cabsweb.org**
+
 👯**https://ds4cabs.github.io/**
